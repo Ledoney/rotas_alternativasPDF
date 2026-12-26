@@ -871,6 +871,18 @@ html:not(.mob) #btnCopy{background:var(--gold);color:var(--navy)}
 :where(html.dk) #lkTema{color:#94baeb}
 html:not(.mob) #lkTema{display:none}
 body:has(#prev[style*="block"]) #toast{bottom:92px}
+#pvGov{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+#pvGov[hidden]{display:none}
+#pvGov .gl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+#pvGov label{display:block;font-size:12.5px;color:var(--mut);margin-bottom:3px}
+#pvGov input{width:100%;min-height:42px;padding:8px 10px;border:1px solid #c4ccd9;border-radius:8px;font:inherit;font-size:15px;background:#fff;color:var(--txt)}
+:where(html.dk) #pvGov input{border:1px solid #374967;background:#182235}
+.mob #pvGov input{font-size:16px}
+#pvGovN{margin-top:7px;font-size:12.5px;color:var(--mut)}
+#pvGovE:not(:empty){margin-top:7px;color:#b3261e;font-weight:600}
+:where(html.dk) #pvGovE:not(:empty){color:#ed9792}
+#pvGov .gb{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+#pvAtu #pvGovOk{flex:1 1 220px;min-height:42px;background:var(--gold);border-color:var(--gold);color:#1b1b1b}
 /* ================= modo escuro: as regras :where(html.dk) foram geradas a partir da regra anterior a cada uma ================= */
 html.dk{color-scheme:dark;--bg:#0c1424;--card:#16213a;--txt:#e6ecf7;--mut:#a6b3c8;--line:#2c3b57;--soft:#1c2942}
 
@@ -888,7 +900,7 @@ html.dk .selo{color:#0B1B36}html.dk .num-ic div{border-color:#fff}
 <header>
   <img id="logo" alt="" src="data:image/png;base64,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">
   <div>
-    <h1><span class="lg">Rotas Alternativas</span><span class="ct">Rotas Alternativas</span> <small style="font-size:.5em;font-weight:600;opacity:.7">v8.1 · 26/12/2026</small></h1>
+    <h1><span class="lg">Rotas Alternativas</span><span class="ct">Rotas Alternativas</span> <small style="font-size:.5em;font-weight:600;opacity:.7">v8.3 · 26/12/2026</small></h1>
     <div class="sub">BPMRv • AGESUL — Rodovias de Mato Grosso do Sul</div>
   </div>
   <a class="em" href="tel:198"><span class="lg">EMERGÊNCIA 198</span><span class="ct">Ligar 198</span></a>
@@ -1097,7 +1109,13 @@ html.dk .selo{color:#0B1B36}html.dk .num-ic div{border-color:#fff}
   <div id="pvL" aria-label="Situação das rotas"></div>
   <div class="body" id="pvBody">
     <div class="fm">
-      <div id="pvAtu" role="status"><span id="pvAtuT"></span><br><button type="button" id="pvAtuOk">Já consultei e nada mudou</button></div>
+      <div id="pvAtu" role="status"><span id="pvAtuT"></span><br><button type="button" id="pvAtuOk">Já consultei e nada mudou</button>
+        <div id="pvGov" hidden>
+          <b>Qual boletim aparece no site do governo?</b>
+          <div class="gl"><div><label for="pvGovD">Data</label><input type="date" id="pvGovD"></div><div><label for="pvGovH">Horário</label><input type="time" id="pvGovH"></div></div>
+          <div id="pvGovN"></div><div id="pvGovE" role="alert"></div>
+          <div class="gb"><button type="button" class="gold" id="pvGovOk">Confirmar e ir para a próxima</button><button type="button" id="pvGovX">Cancelar</button></div>
+        </div></div>
       <fieldset><legend>1. Link do Google Maps</legend>
         <div class="ln"><input type="text" inputmode="url" id="pvLink" placeholder="https://maps.app.goo.gl/…" autocomplete="off" spellcheck="false" aria-label="Link do Google Maps"><button type="button" id="pvAbre">Abrir</button></div>
         <a id="pvOfi" target="_blank" rel="noopener"></a>
@@ -2060,7 +2078,7 @@ function govDaPagina(T,R,Q,S,P,fech){
 /* o que chega do Drive ou de arquivo importado passa por aqui antes de ir para a tela */
 function limpaGov(g){
   if(!g||typeof g!=="object"||!["liberada","com_alternativa","total"].includes(g.sit)) return null; const tx=(v,n)=>typeof v==="string"?v.slice(0,n):"", oc=L=>(Array.isArray(L)?L:[]).slice(0,12).filter(x=>x&&/^(BR|MS)-\d{3}$/.test(x.r)).map(x=>({r:x.r,km:tx(x.km,24),t:tx(x.t,240)})), q=L=>Array.isArray(L)?L.filter(x=>Array.isArray(x)&&/^(BR|MS)-\d{3}$/.test(x[0])&&+x[1]>=0).slice(0,30).map(x=>[x[0],+x[1]]):null;
-  const n={sit:g.sit,b:oc(g.b),oc:oc(g.oc)}; if(g.bol&&/^\d{4}-\d{2}-\d{2}$/.test(g.bol.data)&&/^\d{2}h\d{2}$/.test(g.bol.hora)) n.bol={data:g.bol.data,hora:g.bol.hora};
+  const n={sit:g.sit,b:oc(g.b),oc:oc(g.oc)}; if(g.bol&&/^\d{4}-\d{2}-\d{2}$/.test(g.bol.data)&&/^\d{2}h\d{2}$/.test(g.bol.hora)) { n.bol={data:g.bol.data,hora:g.bol.hora}; if(g.man) n.man=true; }
   for(const [k,m] of [["peso",240],["npav",10],["hab",300],["ht",20]]) if(tx(g[k],m)) n[k]=tx(g[k],m); for(const k of ["q","hq"]) if(q(g[k])) n[k]=q(g[k]); if(+g.hkm>0) n.hkm=+g.hkm; return n;
 }
 const doBoletim=x=>x.bol&&BOL&&BOL.data&&(x.bol.data!==BOL.data||x.bol.hora!==BOL.hora)?` O mapa oficial usa o boletim das ${x.bol.hora}${x.bol.data!==BOL.data?" de "+x.bol.data.split("-").reverse().join("/"):""}; a capa usa o das ${BOL.hora||"?"}${x.bol.data!==BOL.data?" de "+BOL.data.split("-").reverse().join("/"):""}.`:"";
@@ -2083,10 +2101,10 @@ const ovPropria=t=>{ const o=ovDe(t), k=decOv(t).k; return !!(o&&o.link&&["qr","
 function trjOv(t){ const o=ovDe(t); return {o:t.o,d:t.d,veic:outroVeic(t),link:o.link,km:o.km,tempo:o.tempo,rods:o.rods,hab:o.hab,gov:o.gov||{sit:"liberada",b:[],oc:[]},virt:true,...(t.mapa&&t.mapa.c?{mapa:{a:t.mapa.c}}:{})}; }
 function aplicaOv(t,x){ const o=t.ov=t.ov||{};
   if(x.link&&x.link!==o.link){ o.link=x.link; delete o.st; if(t.mapa&&t.mapa.c) t.mapa.ve=true; } if(x.km!=null) o.km=x.km; if(x.tempo) o.tempo=x.tempo; if(x.rods){ if(o.rods&&o.rods!==x.rods&&o.st!=="igual") delete o.st; o.rods=x.rods; } if(x.hab) o.hab=x.hab;
-  if(x.gov){ if(o.gov&&o.gov.sit!==x.gov.sit) delete o.st; o.gov=x.gov; } if(o.gov&&o.gov.sit!=="total"&&o.st==="nao") delete o.st;
+  if(x.gov){ if(o.gov&&o.gov.sit!==x.gov.sit) delete o.st; o.gov=x.gov; t.consOv=Date.now(); } if(o.gov&&o.gov.sit!=="total"&&o.st==="nao") delete o.st;
   if(o.link&&o.link===t.link&&(!o.gov||o.gov.sit!=="total")) o.st="igual"; // o próprio mapa oficial deu o mesmo caminho para os dois
 }
-function aplicaOficial(t,x){ aplicaPrincipal(t,x); t.conf=Date.now(); if(x.veic==="ambos"){ t.ov={}; aplicaOv(t,x); if(x.gov&&x.gov.sit!=="total"&&t.link) t.ov={...t.ov,link:t.link,st:"igual"}; } }
+function aplicaOficial(t,x){ aplicaPrincipal(t,x); t.conf=Date.now(); if(x.gov) t.cons=Date.now(); if(x.veic==="ambos"){ t.ov={}; aplicaOv(t,x); if(x.gov&&x.gov.sit!=="total"&&t.link) t.ov={...t.ov,link:t.link,st:"igual"}; } }
 function aplicaPrincipal(t,x){ const k0=JSON.stringify([t.link,t.rods,t.gov&&t.gov.sit]); aplicaDados(t,x); if(t.mapa&&(t.mapa.a||t.mapa.b||t.mapa.x)&&k0!==JSON.stringify([t.link,t.rods,t.gov&&t.gov.sit])) t.mapa.ve=true; }
 function aplicaDados(t,x){
   if(x.link&&x.link!==(t.link||"")) mudaLink(t,x.link); if(x.km!=null) t.km=x.km; if(x.tempo) t.tempo=x.tempo;
@@ -2234,7 +2252,7 @@ const reabertos=R=>[...cautelas(R),...R.issues.filter(i=>i.it.status==="liberado
 /* ---- rota cadastrada pronta para tela, mapa e PDF ---- */
 let BV=0; const RC=new Map();
 function montaRota(t){
-  const {rev,txt,gov,mapa,ov,msg,conf,...base}=t, ch=BV+JSON.stringify(base); if(RC.has(ch)) return {...RC.get(ch),t}; if(RC.size>300) RC.clear();
+  const {rev,txt,gov,mapa,ov,msg,conf,cons,consOv,...base}=t, ch=BV+JSON.stringify(base); if(RC.has(ch)) return {...RC.get(ch),t}; if(RC.size>300) RC.clear();
   const o=resolvePlace(t.o), d=resolvePlace(t.d); if(!o||!d) return {t,erro:"local não reconhecido",sit:"sem"};
   const veic=t.veic||"leve", lk=lerLink(t.link), lc=t.full&&lk.st!=="rota"?lerLink(t.full):lk, av=[];
   if(lk.modo!=="carro"||lc.modo!=="carro") av.push(`O link está no modo “${lc.modo!=="carro"?lc.modo:lk.modo}”. Troque para carro no Google Maps e copie de novo.`);
@@ -2315,15 +2333,40 @@ function oficialBase(r){
 const horaBol=b=>b?`${b.data.split("-").reverse().join("/")} às ${b.hora}`:"";
 /* a capa e as demais páginas podem discordar: as fontes são publicadas em horários diferentes */
 const SC={liberada:"liberada",com_alternativa:"interditada, com alternativa",total:"interdição total"};
+/* "nada mudou": o operador informa o boletim que viu no site; a data fica guardada e é sugerida nas rotas seguintes */
+let GOV_FORM=false; // depois da primeira confirmação, o quadro já abre nas próximas rotas
+const pad5=h=>String(h||"").padStart(5,"0"), chaveB=b=>`${b.data} ${pad5(b.hora)}`;
+function sugereBol(){
+  let u=null; try{ const x=JSON.parse(localStorage.getItem("ra_gov_bol")||"null"); if(x&&x.data&&Date.now()-x.em<4*36e5) u={data:x.data,hora:x.hora}; }catch(e){}
+  for(const t of TRJ) for(const g of [t.gov,t.ov&&t.ov.gov]) if(g&&g.bol&&(u?chaveB(g.bol)>chaveB(u):!(BOL&&BOL.data&&momBol(BOL)-momBol(g.bol)>=3*36e5)&&(BOL||g.bol.data===new Date().toLocaleDateString("sv")))) u=g.bol;
+  return u;
+}
+function abreGov(v,foco){
+  const t=TRJ[PI]; $("pvGov").hidden=!v; $("pvGovE").textContent=""; if(!v){ pintaPrev(); return; } $("pvAtuOk").hidden=true;
+  const precisa=atrasada(t)||govVelho(t)||diaDe(confDe(t)||0)<diaDe(Date.now()), b=precisa?sugereBol():t.gov&&t.gov.bol; $("pvGovD").value=b?b.data:""; $("pvGovH").value=b?pad5(b.hora).replace("h",":"):"";
+  const df=difere(montaRota(t)); $("pvGovN").innerHTML=`${b&&precisa?"Preenchido com a última data informada. Confira se o site ainda mostra a mesma.":"Está no topo da página do site, em “Boletim de…”."}${df?` <b>Atenção: ${df}</b> Veja se algo mudou mesmo nesta rota.`:""}`; $("pvGovOk").textContent=pendentes().some(x=>x.i!==PI)?"Confirmar e ir para a próxima":"Confirmar";
+  if(foco) $(b?"pvGovOk":"pvGovD").focus();
+}
+function confirmaGov(){
+  const t=TRJ[PI], d=$("pvGovD").value, h=$("pvGovH").value.slice(0,5), erro=x=>{ $("pvGovE").textContent=x; }; if(!d||!h) return erro("Informe a data e o horário que aparecem no site.");
+  const b={data:d,hora:h.replace(":","h")}, m=momBol(b); if(m>Date.now()+36e5) return erro("Esta data ainda não chegou. Confira a data e o horário.");
+  const precisa=atrasada(t)||govVelho(t); if(precisa&&t.gov&&t.gov.bol&&m<momBol(t.gov.bol)) return erro(`Esta rota já tem o boletim de ${horaBol(t.gov.bol)}, que é mais novo.`);
+  t.gov.bol={...b}; t.gov.man=true; t.cons=t.conf=Date.now(); if(t.ov&&t.ov.gov){ t.ov.gov.bol={...b}; t.ov.gov.man=true; t.consOv=t.cons; }
+  try{ localStorage.setItem("ra_gov_bol",JSON.stringify({...b,em:Date.now()})); }catch(e){} GOV_FORM=true; $("pvGov").hidden=true; mexeu();
+  const p=pendentes().filter(x=>x.i!==PI), n=p.find(x=>x.i>PI)||p[0]; if(n) vaiPrev(n.i); else toast("Todas as rotas estão conferidas.",4000);
+}
 const difere=r=>{ const g=r.t.gov, k=capaK(r); return !r.erro&&g&&SC[k]&&k!==g.sit?`Na capa: ${SC[k]}. No mapa oficial: ${SC[g.sit]}.`:""; };
-const govVelho=t=>!!(t.gov&&t.gov.bol&&BOL&&BOL.data&&BOL.hora&&`${t.gov.bol.data} ${t.gov.bol.hora}`<`${BOL.data} ${BOL.hora.padStart(5,"0")}`);
+const momBol=b=>new Date(`${b.data}T${String(b.hora||"00h00").padStart(5,"0").replace("h",":")}:00`).getTime();
+const govVelho=t=>!!(t.gov&&t.gov.bol&&BOL&&BOL.data&&BOL.hora&&momBol(BOL)-momBol(t.gov.bol)>=3*36e5); // o site usa horário pouco diferente do Drive para o mesmo boletim (06h00 e 07h00): só conta de 3 horas em diante
+/* dados do mapa oficial de um dia anterior ao do boletim: a rota não vale como conferida. Consultada de novo já no dia do boletim, vale, mesmo que o site ainda não tenha mudado */
+const deOntem=(g,em)=>!!(g&&g.bol&&BOL&&BOL.data&&g.bol.data<BOL.data&&(+em||0)<new Date(BOL.data+"T00:00:00").getTime()), desatP=t=>deOntem(t.gov,t.cons), desatO=t=>!!t.ov&&deOntem(t.ov.gov,t.consOv), desat=t=>desatP(t)||desatO(t);
 const semTraco=S=>S.esq&&!S.conf&&!(S.vias&&S.vias.length);
 const orientacao=t=>(t.txt||"").trim()||ORI_PADRAO;
 const nomeApp=lk=>lk&&lk.waze?"Waze":"Google Maps"; const linkServe=lk=>["rota","curto","outro","semrota"].includes(lk.st);
 /* situação da pré-análise: semcruz (capa sem situação) | semgov (falta o mapa oficial) | total | semlink | pend | caminho (indisponível sem dizer por onde ir) | qr | ind */
 /* a rota só fica pronta com os dois veículos resolvidos. Interdição total para leves vale também para pesados */
 /* última conferência de cada rota e atualização do dia: iniciada, toda rota conferida antes dela volta a ficar pendente */
-let ATU=0; const confDe=t=>+t.conf||t.rev&&+t.rev.em||0, atrasada=t=>ATU>0&&confDe(t)<ATU;
+let ATU=0; const confDe=t=>+t.conf||t.rev&&+t.rev.em||0, atrasada=t=>ATU>0&&confDe(t)<ATU||desat(t);
 const diaDe=ts=>{ const d=new Date(ts); return new Date(d.getFullYear(),d.getMonth(),d.getDate()).getTime(); };
 function confTxt(ts){ if(!ts) return ["Sem data de conferência",true]; const d=new Date(ts), h=`${String(d.getHours()).padStart(2,"0")}h${String(d.getMinutes()).padStart(2,"0")}`, n=Math.round((diaDe(Date.now())-diaDe(ts))/864e5); return n<=0?[`Conferida hoje às ${h}`,false]:[n===1?`Conferida ontem às ${h}`:`Conferida há ${n} dias (${d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})})`,true]; }
 function decisao(r,capa=true){ const D=decRota(r,capa); return D.k!=="sem"&&TRJ.includes(r.t)&&atrasada(r.t)?{k:"atu",ok:false}:D; }
@@ -2522,7 +2565,7 @@ function limpaTrj(t){
   for(const k of ["link","full"]) if(n[k]&&lerLink(n[k]).st==="invalido") delete n[k];
   if(numBR(t.km)>0) n.km=numBR(t.km); if(["liberada","com_alternativa","total"].includes(t.sit)) n.sit=t.sit;
   for(const k of ["via","bvia"]) if(Array.isArray(t[k])){ const L=t[k].map(p=>Array.isArray(p)?toLL(p[0],p[1]):null).filter(Boolean).slice(0,40); if(L.length) n[k]=L; }
-  if(+t.conf>0) n.conf=+t.conf; if(t.rev&&["qr","ind"].includes(t.rev.st)) n.rev={st:t.rev.st,...(["liberada","com_alternativa","total"].includes(t.rev.sit)?{sit:t.rev.sit}:{}),em:+t.rev.em||0}; const g=limpaGov(t.gov); if(g) n.gov=g; const mp=limpaMapa(t.mapa); if(mp) n.mapa=mp; const mg=limpaMsg(t.msg); if(mg) n.msg=mg; const ov=limpaOv(t.ov); if(ov) n.ov=ov; return n;
+  for(const k of ["conf","cons","consOv"]) if(+t[k]>0) n[k]=+t[k]; if(t.rev&&["qr","ind"].includes(t.rev.st)) n.rev={st:t.rev.st,...(["liberada","com_alternativa","total"].includes(t.rev.sit)?{sit:t.rev.sit}:{}),em:+t.rev.em||0}; const g=limpaGov(t.gov); if(g) n.gov=g; const mp=limpaMapa(t.mapa); if(mp) n.mapa=mp; const mg=limpaMsg(t.msg); if(mg) n.msg=mg; const ov=limpaOv(t.ov); if(ov) n.ov=ov; return n;
 }
 const limpaLista=a=>a.map(limpaTrj).filter(Boolean);
 function loadTrj(){
@@ -2622,7 +2665,7 @@ async function recuperaHist(id,q){
 /* ---- atualização do dia ---- */
 function comDesfazer(msg,f,ms=9000){ toast(`<div class="tb1"><span>${msg}</span><button type="button">Desfazer</button></div>`,ms); $("toast").querySelector("button").onclick=()=>{ $("toast").style.display="none"; f(); }; }
 function iniciaAtu(){
-  if(!TRJ.length||!confirm(`Iniciar a atualização do dia?\n\n• As ${TRJ.length} rotas voltam a ficar pendentes até você consultar cada uma no mapa oficial.\n• A situação da capa volta para Automática em todas.\n• Links, avisos e desenhos continuam salvos.`)) return;
+  if(!TRJ.length||!confirm(`Iniciar a atualização do dia?\n\n• As ${TRJ.length} rotas voltam a ficar pendentes até você confirmar que nada mudou ou colar a página do mapa oficial.\n• A situação da capa volta para Automática em todas.\n• Links, avisos e desenhos continuam salvos.`)) return;
   salvaHist("inicio"); const antes=limpaLista(TRJ), a0=ATU; ATU=Date.now(); TRJ.forEach(t=>delete t.sit); saveTrj(); const ts=TRJ_TS; renderTrj(); abrePrev(pendentes()[0]?.i||0);
   comDesfazer("Atualização iniciada.",()=>{ if(TRJ_TS!==ts){ toast("Já houve mudanças depois do início. Use as versões anteriores da lista.",6000); return; } trocaLista(antes,a0); saveTrj(); fechaPrev(); });
 }
@@ -2750,13 +2793,13 @@ function pintaPub(){ const Q={liberada:0,total:0,com_alternativa:0,conf:0,sem:0}
   const bola=(c,n,x)=>n?`<span><i style="background:${c}"></i>${n} ${x}</span>`:"";
   $("pubCapa").innerHTML=BOL&&TRJ.length?`<div class="cap" title="Situação na capa, pelo boletim do Drive">${bola("#1E8E4E",Q.liberada,Q.liberada>1?"liberadas":"liberada")}${bola("#C62828",Q.total,"sem alternativa")}${bola("#1F5AA6",Q.com_alternativa,"com alternativa")}${bola("#8792a5",Q.conf+Q.sem,"em conferência")}</div>`:"";
   { const d=nums(r=>!!difere(r)), v=nums(r=>!atrasada(r.t)&&(govVelho(r.t)||!!(ovDe(r.t)&&govVelho(ovDe(r.t))))), u=nums(r=>!r.erro&&decOv(r.t).k==="ovfalta"&&!(r.t.gov&&r.t.gov.sit==="total")), h=ATU?"":nums(r=>!r.erro&&confDe(r.t)&&diaDe(confDe(r.t))<diaDe(Date.now()));
-    const L=[h&&`<b>Conferidas antes de hoje:</b> rotas ${h}.`,d&&`<b>A capa e o mapa oficial discordam:</b> rotas ${d}.`,v&&`<b>Consultadas antes do boletim atual:</b> rotas ${v}. Consulte de novo.`,u&&`<b>Com um QR Code só</b>, sem link do outro tipo de veículo: rotas ${u}.`].filter(Boolean);
+    const w=nums(r=>desat(r.t)), L=[w&&`<b>Dados do mapa oficial de dia anterior:</b> rotas ${w}. Confirme que nada mudou no site ou cole a página.`,h&&`<b>Conferidas antes de hoje:</b> rotas ${h}.`,d&&`<b>A capa e o mapa oficial discordam:</b> rotas ${d}.`,v&&`<b>Consultadas antes do boletim atual:</b> rotas ${v}. Consulte de novo.`,u&&`<b>Com um QR Code só</b>, sem link do outro tipo de veículo: rotas ${u}.`].filter(Boolean);
     $("pubPts").hidden=!L.length||!TRJ.length; $("pubPtsT").textContent=L.length>1?`${L.length} pontos a conferir`:"1 ponto a conferir"; $("pubDif").innerHTML=L.map(x=>`<p>${x}</p>`).join(""); }
   const p=pendentes(), n=p.length, a=$("pubAv"); $("btnPdf").disabled=!TRJ.length; $("btnPrev").disabled=!TRJ.length;
-  $("btnPdfT").textContent=n&&exige()?TRJ.some(atrasada)?"Continuar a atualização":`Conferir ${n} rota${n>1?"s":""} pendente${n>1?"s":""}`:"Gerar PDF e imagens"; $("btnPrev").hidden=!!n&&exige();
+  $("btnPdfT").textContent=n&&exige()?TRJ.some(atrasada)?ATU?"Continuar a atualização":`Atualizar ${n} rota${n>1?"s":""}`:`Conferir ${n} rota${n>1?"s":""} pendente${n>1?"s":""}`:"Gerar PDF e imagens"; $("btnPrev").hidden=!!n&&exige();
   $("navN").textContent=n||""; $("navN").title=n?`${n} rota(s) por conferir`:""; $("pubBar").style.display=TRJ.length?"":"none"; $("pubBar").firstElementChild.style.width=(TRJ.length?100*(TRJ.length-n)/TRJ.length:0)+"%";
-  const at=TRJ.filter(atrasada).length; a.style.display=TRJ.length?"":"none"; a.textContent=at?`Atualização do dia: ${TRJ.length-at} de ${TRJ.length} rotas consultadas`:n?`${TRJ.length-n} de ${TRJ.length} rotas conferidas`:`Todas as ${TRJ.length} rotas estão conferidas`;
-  $("btnAtu").hidden=!!at||!TRJ.length; $("btnAtuX").hidden=!at; }
+  const at=TRJ.filter(atrasada).length; a.style.display=TRJ.length?"":"none"; a.textContent=at?ATU?`Atualização do dia: ${TRJ.length-at} de ${TRJ.length} rotas consultadas`:`${at} rota${at>1?"s":""} com dados do mapa oficial de dia anterior`:n?`${TRJ.length-n} de ${TRJ.length} rotas conferidas`:`Todas as ${TRJ.length} rotas estão conferidas`;
+  $("btnAtu").hidden=!!(at&&ATU)||!TRJ.length; $("btnAtuX").hidden=!(at&&ATU); }
 function abrePrev(i){ if(!TRJ.length) return; HIST=[]; PI=Math.max(0,Math.min(TRJ.length-1,i||0)); $("prev").style.display="block"; pvModo=""; pvFit=true; $("pvBody").scrollTop=0; iniciaPvMap(); pintaPrev(true); if(pvMap) setTimeout(()=>{ pvMap.invalidateSize({pan:false}); pvFit=true; pintaPvMapa(); },60); }
 function fechaPrev(){ $("prev").style.display="none"; $("prev").classList.remove("mapao"); pvModo=""; renderTrj(); if(RES&&RES.i>=0&&TRJ[RES.i]){ const i=RES.i; RES=oficial(montaRota(TRJ[i])); RES.i=i; renderRoutes(); buildResponse(); } }
 function vaiPrev(i){ PI=(i+TRJ.length)%TRJ.length; pvModo=""; pvFit=true; $("pvBody").scrollTop=0; pintaPrev(true); }
@@ -2847,13 +2890,13 @@ function pintaPrev(todo){
   // 4. as duas fontes, lado a lado
   { const li=I=>I.map(issueLine).join(""), df=difere(r);
     $("pvOc").innerHTML=(df?`<div class="warn"><b>As fontes discordam.</b> ${df}${govVelho(t)?" O mapa oficial foi consultado antes do boletim atual: consulte de novo.":" Confira qual é a mais recente antes de publicar."}</div>`:govVelho(t)?`<div class="warn">O mapa oficial foi consultado com o boletim de ${horaBol(g.bol)}. O do Drive é mais novo: consulte de novo.</div>`:"")
-      +`<b class="mut">Mapa oficial · página 2 em diante${g&&g.bol?` · boletim de ${horaBol(g.bol)}`:""}</b>`+(!g?'<div class="iss v">Ainda não consultado.</div>':(F.M?li(F.M.issues):g.b.map(x=>issueLine(ocGov(x,"bloq"))).join(""))+(li(F.S.issues)||(total?"":semOc()))+(g.peso?`<div class="iss p">⚠️ ${esc(g.peso)}</div>`:"")+(g.npav?`<div class="iss p">⚠️ ${esc(g.npav)} km não pavimentados.</div>`:""))
+      +`<b class="mut">Mapa oficial · página 2 em diante${g&&g.bol?` · boletim de ${horaBol(g.bol)}${g.man?", data informada por você":""}`:""}</b>`+(!g?'<div class="iss v">Ainda não consultado.</div>':(F.M?li(F.M.issues):g.b.map(x=>issueLine(ocGov(x,"bloq"))).join(""))+(li(F.S.issues)||(total?"":semOc()))+(g.peso?`<div class="iss p">⚠️ ${esc(g.peso)}</div>`:"")+(g.npav?`<div class="iss p">⚠️ ${esc(g.npav)} km não pavimentados.</div>`:""))
       +`<b class="mut">Boletim do Drive · só a capa${BOL&&BOL.hora?` · ${esc(BOL.hora)}`:""}</b>`+(!BOL?'<div class="iss v">Carregue o boletim.</div>':r.P&&r.P!==S?li(r.P.issues)||'<div class="iss l">Nenhuma ocorrência no caminho principal.</div>':li(S.issues)||'<div class="iss l">Nenhuma ocorrência neste trajeto.</div>'); }
   // mapa e cartão do PDF
   if(pvModo==="c"&&!ovPropria(t)||pvModo&&g&&(g.sit==="liberada"&&"bx".includes(pvModo)||g.sit==="total"&&pvModo==="a")) pvModo=""; pintaEditor(t,r,g);
   pintaPvMapa(); $("pvCard").innerHTML=caixaPv(F);
-  { const [x]=confTxt(confDe(t)), a=atrasada(t), base=decRota(r), velha=diaDe(confDe(t)||0)<diaDe(Date.now()); $("pvAtu").className=a?"pe":""; $("pvAtuOk").hidden=!(a||velha)||!base.ok;
-    $("pvAtuT").innerHTML=a?`<b>Falta atualizar esta rota.</b> ${x}. Consulte no mapa oficial, copie a página e cole no item 1.${base.ok?"":` Também falta: ${DEC[base.k][1].toLowerCase()}.`}`:`<b>${x}.</b>`; $("pvAtu").querySelector("br").style.display=$("pvAtuOk").hidden?"none":""; }
+  { const [x]=confTxt(confDe(t)), a=atrasada(t), base=decRota(r), velha=diaDe(confDe(t)||0)<diaDe(Date.now()); $("pvAtu").className=a?"pe":""; const dp=desatP(t), d=dp||desatO(t); const pr=a||velha||govVelho(t); $("pvAtuOk").hidden=!base.ok||!t.gov; $("pvAtuOk").textContent=pr?"Já consultei e nada mudou":"Mudar a data do boletim"; if(todo) $("pvGov").hidden=true;
+    $("pvAtuT").innerHTML=d?`<b>${dp?"Esta rota":"A rota do segundo QR Code"} está com os dados do boletim de ${horaBol((dp?t.gov:t.ov.gov).bol)}.</b> Se nada mudou no site, confirme abaixo. Se algo mudou, copie a página e cole ${dp?"no item 1":"no quadro do segundo QR Code"}.${base.ok?"":` Falta também: ${DEC[base.k][1].toLowerCase()}.`}`:a?`<b>Falta atualizar esta rota.</b> ${x}. Se nada mudou no site, confirme abaixo. Se algo mudou, copie a página e cole no item 1.${base.ok?"":` Também falta: ${DEC[base.k][1].toLowerCase()}.`}`:`<b>${x}.</b>${t.gov&&t.gov.bol?` Mapa oficial: boletim de ${horaBol(t.gov.bol)}.`:""}`; $("pvAtu").querySelector("br").style.display=$("pvAtuOk").hidden?"none":""; if(todo&&pr&&GOV_FORM&&!$("pvAtuOk").hidden) abreGov(true); else if(!$("pvGov").hidden) $("pvAtuOk").hidden=true; }
   $("pvProx").className=D.ok?"gold":"sec"; const p=pendentes(); $("pvR").textContent=`${TRJ.length-p.length} de ${TRJ.length} conferidas`; $("pvProx").style.display=p.some(x=>x.i!==PI)?"":"none"; $("pvPdf").disabled=!!p.length&&exige();
 }
 const seloPv=(v,x,pre)=>x?`<div class="selo">${ico("alert",17,"#0B1B36",2.4)}<span>${pre?VT[v]+": ":""}${esc(x)}</span></div>`:"";
@@ -2901,7 +2944,7 @@ function ligaPrev(){
   $("btnPrev").onclick=()=>{ const p=pendentes(); abrePrev(p.length?p[0].i:0); }; $("pvX").onclick=fechaPrev; $("pvAnt").onclick=()=>vaiPrev(PI-1); $("pvPro").onclick=()=>vaiPrev(PI+1);
   $("pvL").onclick=e=>{ const b=e.target.closest("button"); if(b) vaiPrev(+b.dataset.i); };
   $("pvProx").onclick=()=>{ const p=pendentes().filter(x=>x.i!==PI); const n=p.find(x=>x.i>PI)||p[0]; if(n) vaiPrev(n.i); };
-  $("pvPdf").onclick=()=>gerarPdfTrajetos(); $("pvAtuOk").onclick=()=>{ TRJ[PI].conf=Date.now(); mexeu(); };
+  $("pvPdf").onclick=()=>gerarPdfTrajetos(); $("pvAtuOk").onclick=()=>abreGov(true,true); $("pvGovX").onclick=()=>abreGov(false); $("pvGovOk").onclick=confirmaGov; for(const id of ["pvGovD","pvGovH"]) $(id).onkeydown=e=>{ if(e.key==="Enter"){ e.preventDefault(); confirmaGov(); } };
   $("btnAtu").onclick=iniciaAtu; $("btnAtuX").onclick=cancelaAtu; $("btnHist").onclick=verHist; $("histL").onclick=e=>{ const b=e.target.closest("[data-h]"); if(b) recuperaHist(b.dataset.h,b.parentElement.querySelector("b").textContent); };
   $("pvAbre").onclick=()=>{ const lk=lerLink(TRJ[PI].link); if(linkServe(lk)) abrirLink(lk.url); };
   const campo=(id,f,ev="change")=>$(id).addEventListener(ev,()=>{ const t=TRJ[PI]; if(t){ pvFit=true; f(t,$(id).value.trim()); } });
@@ -2944,7 +2987,7 @@ function ligaPrev(){
 }
 
 /* ---- geração do PDF (layout institucional BPMRv) ---- */
-const APP_VER="v8.1 · 26/12/2026";
+const APP_VER="v8.3 · 26/12/2026";
 async function gerarPdfTrajetos(){
   if(!BOL){ const m='Carregue o boletim antes de gerar o PDF.'; pdfMsg(`<div class="err">${m}</div>`); toast(m,5000); return; }
   if(!TRJ.length) return; const p=pendentes(); if(p.length&&exige()){ abrePrev(p[0].i); return; }
