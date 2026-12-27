@@ -805,7 +805,7 @@ html:not(.mob) #btnCopy{background:var(--gold);color:var(--navy)}
 .pvst .badge{text-transform:none}
 #pvMsgBox label{display:flex;justify-content:space-between}
 #pvMsgBox .ct2{font-weight:400}
-.selo{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:8px;padding:6px 9px;border-radius:8px;background:#EF8A1F;color:#08223F;font-size:13px;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
+.selo{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:8px;padding:6px 9px;border-radius:8px;background:#FFAF00;color:#08223F;font-size:13px;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
 .selo svg{flex:none}
 .pc1+.selo{max-width:520px}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
@@ -966,29 +966,85 @@ body:has(#prev[style*="block"]) #toast{bottom:92px}
 .lgb{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px 12px}
 .lgg summary::-webkit-details-marker{display:none}
 .lgg[open] summary span{display:none}
-.let{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:6px 0 12px;font-size:13px;color:var(--mut)}
-.let[hidden]{display:none}
-.let span{margin-left:auto}
-.let button{min-width:28px;min-height:28px;padding:2px 7px;border-radius:7px;background:#fff;border:1px solid #c4ccd9;color:var(--navy);font-size:15px;line-height:1}
-:where(html.dk) .let button{background:#182235;border:1px solid #374967;color:#e6ecf7}
-.let .aut,.let .ng{font-size:12.5px;font-weight:600}
-.let .ng b{font-weight:800}
-.let .aut[aria-pressed=true]{background:#e3eaf5}
-:where(html.dk) .let .aut[aria-pressed=true]{background:#19273e}
-.let output{min-width:32px;text-align:center;font-size:13.5px;font-weight:700;color:var(--navy)}
-:where(html.dk) .let output{color:#e6ecf7}
 #pvMapaH{margin-top:4px;font-size:13px;line-height:1.4;color:var(--mut)}
 #pvMapaH[hidden]{display:none}
 #pvMapaH .bar{height:7px;margin-top:5px;border-radius:9px;background:#dfe5ee;overflow:hidden}
 :where(html.dk) #pvMapaH .bar{background:#23334e}
 #pvMapaH i{display:block;height:100%;border-radius:9px;background:#2f8f5b}
 #pvMapaH.pq i{background:#d98a00}
-.mob .let button{min-height:38px;min-width:36px}
 .mob #pvMsgL,.mob #pvMsgP{min-height:92px}
 #pub #pubPdf.al{display:block;line-height:1.5}
 #pubPdf b{display:block}
 .selo.mx{font-weight:500}
 .selo b{font-weight:800}
+.avx{position:relative;margin-bottom:12px;border:1px solid #c4ccd9;border-radius:8px;background:#fff}
+:where(html.dk) .avx{border:1px solid #374967;background:#182235}
+.avx textarea{display:block;border:0;background:none;border-radius:8px}
+.avx .let{display:none;align-items:center;min-height:32px;background:#f4f7fb;border-top:1px solid #dde3ed;border-radius:0 0 7px 0;font-size:13px}
+:where(html.dk) .avx .let{background:#1b283d;border-top:1px solid #374967}
+.gp{display:flex;align-items:center;gap:4px;padding:0 7px;position:relative}
+.gp+.gp:not(.gc)::before,.gc::before{content:"";position:absolute;left:0;top:50%;height:18px;margin-top:-9px;border-left:1px solid #d3dbe7}
+:where(html.dk) .gp+.gp:not(.gc)::before,:where(html.dk) .gc::before{border-left:1px solid #374967}
+.gc{margin-left:auto}
+.let .gp>button{position:relative;min-width:24px;min-height:31px;margin:0;padding:0 5px;border:0;border-radius:6px;background:none;color:#0B1B36;font-size:15px;font-weight:600;line-height:1}
+:where(html.dk) .let .gp>button{color:#e6ecf7}
+.let .gp>.ng{font-size:14px;font-weight:800}
+.let .gp>.aut{min-height:22px;padding:0 6px;font-size:12px;color:#55637b}
+:where(html.dk) .let .gp>.aut{color:#a6b3c8}
+.let .gp>.aut[aria-pressed=true]{background:#dfe8f4;color:#0B1B36}
+:where(html.dk) .let .gp>.aut[aria-pressed=true]{background:#19293e;color:#e6ecf7}
+.let .gp>.cp{display:flex;align-items:center;gap:6px;font-size:13px;color:#1E5C96}
+:where(html.dk) .let .gp>.cp{color:#95c1ea}
+.cp span{display:none}
+.let .gp>button[aria-disabled=true],.let .gp>button:disabled{color:#a9b5c6;opacity:1}
+.let output{min-width:30px;text-align:center;font-size:13.5px;font-weight:700;color:#0B1B36}
+:where(html.dk) .let output{color:#e6ecf7}
+.cpm{position:absolute;right:0;top:calc(100% + 6px);z-index:30;width:min(330px,100%);padding:11px;background:#fff;border:1px solid #cbd4e2;border-radius:11px;box-shadow:0 10px 28px rgba(8,34,63,.24)}
+:where(html.dk) .cpm{background:#182235;border:1px solid #374967}
+.cpm p{margin:0 0 7px;font-size:13px;color:#55637b}
+:where(html.dk) .cpm p{color:#a6b3c8}
+.cpm p b{color:#0B1B36}
+:where(html.dk) .cpm p b{color:#e6ecf7}
+.cpm small{display:block;margin-top:7px;font-size:12.5px;color:#55637b}
+:where(html.dk) .cpm small{color:#a6b3c8}
+.cpm button{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;min-height:38px;margin:0;padding:6px 9px;border:0;border-radius:8px;background:none;color:#0B1B36;font-size:14px;font-weight:600;text-align:left}
+:where(html.dk) .cpm button{color:#e6ecf7}
+.cpm em{font-style:normal;font-weight:400;font-size:13px;color:#55637b}
+:where(html.dk) .cpm em{color:#a6b3c8}
+.cpm button:disabled{color:#8a96a9}
+.avx.tem,.avx:focus-within{border-left:6px solid var(--c)}
+.avx:focus-within{box-shadow:0 0 0 2px #1E6FB5}
+.avx textarea:focus{outline:none;box-shadow:none}
+.avx.tem textarea,.avx:focus-within textarea{border-radius:0 8px 0 0}
+.avx.tem .let,.avx:focus-within .let{display:flex}
+html.dk .avx textarea{background:none}
+.let button:disabled{pointer-events:none}
+.let [aria-disabled=true]{cursor:default}
+.let .cor{gap:8px;padding:0 9px}
+.let .cor>button,html.dk .let .cor>button{width:18px;height:18px;min-width:18px;min-height:18px;padding:0;border-radius:50%;border:1px solid rgba(8,34,63,.4);color:#08223F;font-size:11px;font-weight:800;transition:transform .12s}
+.let .cor>button[aria-pressed=true]{box-shadow:0 0 0 1.5px #fff,0 0 0 3px #0E3B6E}
+html.dk .let .cor>button[aria-pressed=true]{box-shadow:0 0 0 1.5px #0f1829,0 0 0 3px #fff}
+.let .cor>button[aria-pressed=true]::before{content:"✓"}
+.let .cor>button::after{content:"";position:absolute;inset:-7px -4px}
+.cpm[hidden]{display:none}
+.cpm i{display:inline-block;width:14px;height:14px;border-radius:50%;border:1px solid rgba(8,34,63,.4);vertical-align:-2px}
+.selo.prova{outline:2px dashed #0E3B6E;outline-offset:2px}
+html.dk .selo.prova{outline-color:#fff}
+@media(hover:hover){.let .cor>button:hover{transform:scale(1.15)}.let .gp>button:not([data-c]):not([aria-disabled=true]):not(.aut):hover{background:rgba(30,111,181,.14)}.cpm button:not(:disabled):hover{background:rgba(30,111,181,.14)}
+.let [data-tip]:hover::after,.let [data-tip]:focus-visible::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 5px);transform:translateX(-50%);z-index:20;padding:5px 9px;border-radius:7px;background:#0E3B6E;color:#fff;font-size:12.5px;font-weight:600;line-height:1.2;white-space:nowrap;pointer-events:none}
+.let .ng[data-tip]:hover::after,.let .ng[data-tip]:focus-visible::after{left:0;transform:none}.let .cp[data-tip]:hover::after,.let .cp[data-tip]:focus-visible::after{left:auto;right:0;transform:none}.let .cp[aria-expanded=true]::after{display:none}}
+.mob .avx .let{flex-wrap:wrap;padding:4px 0}
+.mob .let .gp>button{min-height:38px;min-width:36px}
+.mob .let .gp>.aut{min-height:30px;padding:0 10px;font-size:13px}
+.mob .let .gl{order:2;flex-basis:100%;gap:8px}
+.mob .let .gl::before{display:none}
+.mob .cp span{display:inline}
+.mob .let .gp{padding:0 4px}.mob .let .cor{gap:11px;padding:0 9px}
+html.mob .let .cor>button{width:26px;height:26px;min-width:26px;min-height:26px;font-size:14px}
+.mob .let .cor>button::after{inset:-7px -6px}
+.mob .cpm button{min-height:44px}
+@media(max-width:384px){.mob .cp span{display:none}.mob .let .cor{gap:13px;padding:0 12px}}
+@media(prefers-reduced-motion:reduce){.let .cor>button{transition:none}}
 /* ================= modo escuro: as regras :where(html.dk) foram geradas a partir da regra anterior a cada uma ================= */
 html.dk{color-scheme:dark;--bg:#0c1424;--card:#16213a;--txt:#e6ecf7;--mut:#a6b3c8;--line:#2c3b57;--soft:#1c2942}
 
@@ -1006,7 +1062,7 @@ html.dk .selo{color:#0B1B36}html.dk .num-ic div{border-color:#fff}
 <header>
   <img id="logo" alt="" src="data:image/png;base64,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">
   <div>
-    <h1><span class="lg">Rotas Alternativas</span><span class="ct">Rotas Alternativas</span> <small style="font-size:.5em;font-weight:600;opacity:.7">v9.8 · 27/12/2026</small></h1>
+    <h1><span class="lg">Rotas Alternativas</span><span class="ct">Rotas Alternativas</span> <small style="font-size:.5em;font-weight:600;opacity:.7">v9.11 · 27/12/2026</small></h1>
     <div class="sub">BPMRv • AGESUL - Rodovias de Mato Grosso do Sul</div>
   </div>
   <a class="em" href="tel:198"><span class="lg">EMERGÊNCIA 198</span><span class="ct">Ligar 198</span></a>
@@ -1282,10 +1338,12 @@ html.dk .selo{color:#0B1B36}html.dk .num-ic div{border-color:#fff}
       </fieldset>
       <fieldset id="pvMsgBox"><legend>Aviso abaixo do QR Code (opcional)</legend>
         <div class="mut" style="margin-bottom:4px">Mensagem curta, em destaque no PDF. Ex.: Restrição pela BR-463.</div>
-        <label for="pvMsgL">Veículos leves <span class="ct2" id="pvMsgLn"></span></label><textarea id="pvMsgL" maxlength="200" rows="2" autocomplete="off" placeholder="Sem aviso" style="resize:vertical"></textarea>
-        <div class="let" data-v="leve" role="group" aria-label="Letra do aviso de veículos leves"><button type="button" data-b="1" class="ng" title="Selecione um trecho do aviso e toque aqui (Ctrl+B)"><b>N</b> Negrito</button><span class="tl">Letra</span><button type="button" data-d="-0.5" aria-label="Diminuir a letra em 0,5">−</button><output></output><button type="button" data-d="0.5" aria-label="Aumentar a letra em 0,5">+</button><button type="button" data-d="0" class="aut">Automático</button></div>
-        <label for="pvMsgP">Veículos pesados <span class="ct2" id="pvMsgPn"></span></label><textarea id="pvMsgP" maxlength="200" rows="2" autocomplete="off" placeholder="Sem aviso" style="resize:vertical"></textarea>
-        <div class="let" data-v="pesado" role="group" aria-label="Letra do aviso de veículos pesados"><button type="button" data-b="1" class="ng" title="Selecione um trecho do aviso e toque aqui (Ctrl+B)"><b>N</b> Negrito</button><span class="tl">Letra</span><button type="button" data-d="-0.5" aria-label="Diminuir a letra em 0,5">−</button><output></output><button type="button" data-d="0.5" aria-label="Aumentar a letra em 0,5">+</button><button type="button" data-d="0" class="aut">Automático</button></div>
+        <label for="pvMsgL">Veículos leves <span class="ct2" id="pvMsgLn"></span></label><div class="avx" data-v="leve"><textarea id="pvMsgL" maxlength="200" rows="2" autocomplete="off" placeholder="Sem aviso" style="resize:vertical"></textarea>
+        <div class="let" data-v="leve" role="toolbar" aria-label="Estilo do aviso de veículos leves"><div class="gp"><button type="button" data-b="1" class="ng" aria-label="Negrito no trecho selecionado">N</button></div><div class="gp cor" data-v="leve" role="group" aria-label="Cor do selo do aviso de veículos leves"><button type="button" data-c="laranja" style="background:#FFAF00" title="Laranja" aria-label="Laranja"></button><button type="button" data-c="amarela" style="background:#FDFF00" title="Amarela" aria-label="Amarela"></button><button type="button" data-c="azul" style="background:#40CCFF" title="Azul" aria-label="Azul"></button><button type="button" data-c="verde" style="background:#27E938" title="Verde" aria-label="Verde"></button></div><div class="gp gl" role="group" aria-label="Tamanho da letra do aviso de veículos leves"><button type="button" data-d="-0.5" aria-label="Diminuir a letra em 0,5" data-tip="Diminuir a letra">−</button><output></output><button type="button" data-d="0.5" aria-label="Aumentar a letra em 0,5" data-tip="Aumentar a letra">+</button><button type="button" data-d="0" class="aut" aria-label="Tamanho automático da letra" data-tip="Tamanho automático">Auto</button></div><div class="gp gc"><button type="button" data-k="1" class="cp" aria-haspopup="menu" aria-expanded="false" aria-label="Copiar estilo para outros avisos"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4V4h11v1"/></svg><span>Copiar estilo</span></button></div></div>
+        <div class="cpm" role="menu" hidden></div></div>
+        <label for="pvMsgP">Veículos pesados <span class="ct2" id="pvMsgPn"></span></label><div class="avx" data-v="pesado"><textarea id="pvMsgP" maxlength="200" rows="2" autocomplete="off" placeholder="Sem aviso" style="resize:vertical"></textarea>
+        <div class="let" data-v="pesado" role="toolbar" aria-label="Estilo do aviso de veículos pesados"><div class="gp"><button type="button" data-b="1" class="ng" aria-label="Negrito no trecho selecionado">N</button></div><div class="gp cor" data-v="pesado" role="group" aria-label="Cor do selo do aviso de veículos pesados"><button type="button" data-c="laranja" style="background:#FFAF00" title="Laranja" aria-label="Laranja"></button><button type="button" data-c="amarela" style="background:#FDFF00" title="Amarela" aria-label="Amarela"></button><button type="button" data-c="azul" style="background:#40CCFF" title="Azul" aria-label="Azul"></button><button type="button" data-c="verde" style="background:#27E938" title="Verde" aria-label="Verde"></button></div><div class="gp gl" role="group" aria-label="Tamanho da letra do aviso de veículos pesados"><button type="button" data-d="-0.5" aria-label="Diminuir a letra em 0,5" data-tip="Diminuir a letra">−</button><output></output><button type="button" data-d="0.5" aria-label="Aumentar a letra em 0,5" data-tip="Aumentar a letra">+</button><button type="button" data-d="0" class="aut" aria-label="Tamanho automático da letra" data-tip="Tamanho automático">Auto</button></div><div class="gp gc"><button type="button" data-k="1" class="cp" aria-haspopup="menu" aria-expanded="false" aria-label="Copiar estilo para outros avisos"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4V4h11v1"/></svg><span>Copiar estilo</span></button></div></div>
+        <div class="cpm" role="menu" hidden></div></div>
         <div id="pvMapaH" hidden><span></span><div class="bar"><i></i></div></div>
         <div class="mut" id="pvMsgAv" style="margin-top:6px"></div>
       </fieldset>
@@ -2721,13 +2779,14 @@ function limpaOv(o){ if(!o||typeof o!=="object") return null; const n={}; if(["i
   if(n.link&&!linkServe(lerLink(n.link))) delete n.link; if(numBR(o.km)>0) n.km=numBR(o.km); if(typeof o.lib==="string"&&o.lib) n.lib=o.lib.slice(0,400); const g=limpaGov(o.gov); if(g) n.gov=g; return Object.keys(n).length?n:null; }
 /* avisos curtos que saem abaixo de cada QR Code: {leve,pesado} */
 const MSGMAX=120;
-const LETMIN=14, LETMAX=26, LETK={leve:"fl",pesado:"fp"}; // letra do aviso: de 14 (mínimo da diretriz) a 26, de meio em meio ponto
+const LETMIN=14, LETMAX=26, LETK={leve:"fl",pesado:"fp"}; const CORK={leve:"cl",pesado:"cp"}, CORES={laranja:["Laranja","#FFAF00"],amarela:["Amarela","#FDFF00"],azul:["Azul","#40CCFF"],verde:["Verde","#27E938"]}, corDe=(t,v)=>{ const c=(t.msg||{})[CORK[v]]; return Object.hasOwn(CORES,c)?c:"laranja"; }, corHex=(t,v)=>CORES[corDe(t,v)][1]; // cor do selo: sem nada gravado, laranja
+// letra do aviso: de 14 (mínimo da diretriz) a 26, de meio em meio ponto
 /* negrito no aviso: o trecho fica entre ** no texto. O limite de letras não conta os asteriscos */
 const negLe=x=>{ const R=[]; String(x||"").replace(/\s+/g," ").trim().split("**").forEach((p,i,a)=>{ const b=i%2===1&&i<a.length-1; for(const c of p) R.push([c,b]); }); return R; };
 const negEsc=R=>{ let o="", on=false; const L=R.map(([c,b])=>[c,b]); for(let i=0;i<L.length;i++) if(L[i][0]===" "&&L[i][1]&&(!i||!L[i-1][1]||i===L.length-1||!L[i+1][1])) L[i][1]=false; for(const [c,b] of L){ if(b!==on){ o+="**"; on=b; } o+=c; } return on?o+"**":o; };
 const semNeg=x=>negLe(x).map(c=>c[0]).join("");
 const negHtml=x=>{ let o="", on=false; for(const [c,b] of negLe(x)){ if(b!==on){ o+=b?"<b>":"</b>"; on=b; } o+=esc(c); } return on?o+"</b>":o; }, temNeg=x=>negLe(x).some(c=>c[1]);
-function limpaMsg(m){ if(!m||typeof m!=="object") return null; const n={}; for(const v of ["leve","pesado"]) if(typeof m[v]==="string"&&semNeg(m[v]).trim()){ n[v]=negEsc(negLe(m[v]).slice(0,MSGMAX)).trim(); const f=Math.round(+m[LETK[v]]*2)/2; if(f>=LETMIN&&f<=LETMAX) n[LETK[v]]=f; } return Object.keys(n).length?n:null; }
+function limpaMsg(m){ if(!m||typeof m!=="object") return null; const n={}; for(const v of ["leve","pesado"]) if(typeof m[v]==="string"&&semNeg(m[v]).trim()){ n[v]=negEsc(negLe(m[v]).slice(0,MSGMAX)).trim(); const f=Math.round(+m[LETK[v]]*2)/2; if(f>=LETMIN&&f<=LETMAX) n[LETK[v]]=f; const c=m[CORK[v]]; if(c!=="laranja"&&Object.hasOwn(CORES,c)) n[CORK[v]]=c; } return Object.keys(n).length?n:null; }
 const msgDe=(t,v)=>(limpaMsg(t.msg)||{})[v]||"";
 function limpaTrj(t){
   const o=t&&resolvePlace(t.o), d=t&&resolvePlace(t.d); if(!o||!d) return null; const n={o:o.name,d:d.name,veic:t.veic==="pesado"?"pesado":"leve"};
@@ -2786,7 +2845,7 @@ const txTrj=t=>t?JSON.stringify(limpaTrj(t)):"";
 /* a mesma rota mexida pelos dois: hora de conferência e avisos se juntam sozinhos. O caminho (link, rodovias, situação, tempo, desenho) vai inteiro de um lado só, para não misturar metade de cada; se os dois mexeram nele, devolve null e o sistema pergunta */
 function juntaRota(b,m,d){
   if(!b||!m||!d) return null; [b,m,d]=[b,m,d].map(limpaTrj); const cam=t=>{ const {conf,cons,consOv,msg,rev,...y}=t; return JSON.stringify({...y,rev:rev&&[rev.st,rev.sit]}); }, B=cam(b), X=cam(m), Y=cam(d); if(X!==Y&&X!==B&&Y!==B) return null;
-  const r={...(X===B?d:m)}, g={}; for(const v of ["leve","pesado"]){ const [p,q,s]=[b,m,d].map(t=>t.msg&&t.msg[v]?JSON.stringify([t.msg[v],t.msg[LETK[v]]||0]):""); if(q!==s&&q!==p&&s!==p) return null; const x=q===p?s:q; if(x){ const [tx,f]=JSON.parse(x); g[v]=tx; if(f) g[LETK[v]]=f; } } delete r.msg; if(Object.keys(g).length) r.msg=g;
+  const r={...(X===B?d:m)}, g={}; for(const v of ["leve","pesado"]){ const [p,q,s]=[b,m,d].map(t=>t.msg&&t.msg[v]?JSON.stringify([t.msg[v],t.msg[LETK[v]]||0,t.msg[CORK[v]]||""]):""); if(q!==s&&q!==p&&s!==p) return null; const x=q===p?s:q; if(x){ const [tx,f,c]=JSON.parse(x); g[v]=tx; if(f) g[LETK[v]]=f; if(c) g[CORK[v]]=c; } } delete r.msg; if(Object.keys(g).length) r.msg=g;
   if(X===Y) for(const c of ["conf","cons","consOv"]){ const n=Math.max(m[c]||0,d[c]||0); if(n) r[c]=n; } return r;
 }
 function junta(base,meu,dele,fica){
@@ -2880,7 +2939,7 @@ const limpaPdf=p=>p&&+p.em>0&&typeof p.h==="string"?{em:+p.em,q:cta(p.q,40),h:ct
 const juntaLog=(A,B)=>{ const M=new Map(); for(const x of [...A,...B]){ const u=M.get(x.i); if(!u||x.em>=u.em) M.set(x.i,x); } return limpaLog([...M.values()].sort((a,b)=>a.em-b.em)); };
 /* o que cada rota tem, em palavras. "~" marca o que mudou sem valor legível (link e desenho) */
 function campos(t){ const g=t.gov, L=q=>(q||[]).map(x=>x.r+(x.km?` km ${x.km}`:"")+(x.t?` (${x.t})`:"")).join("; "), o=t.ov, m=t.msg||{};
-  return {"link":"~"+(t.link||""),"rodovias":t.rods||"","caminho principal":t.hab||"","distância":t.km?`${fmtNum(t.km)} km`:"","tempo":t.tempo||"","orientação":t.txt||"","situação na capa":t.sit?SC[t.sit]:"automática","situação no mapa oficial":g?SITG[g.sit]:"","boletim do mapa oficial":g&&g.bol?horaBol(g.bol):"","bloqueios":g?L(g.b):"","restrições":g?L(g.oc):"","aviso de veículos leves":m.leve||"","aviso de veículos pesados":m.pesado||"","letra do aviso de leves":m.leve?m.fl?fmtNum(m.fl):"automática":"","letra do aviso de pesados":m.pesado?m.fp?fmtNum(m.fp):"automática":"","QR Code":t.rev?t.rev.st==="qr"?"liberado":"link indisponível":"a validar","segundo QR Code":o?"~"+[o.st,o.link,o.km,o.tempo,o.rods,JSON.stringify(o.gov||"")].join("|"):"~","desenho do mapa":"~"+JSON.stringify(t.mapa||"")}; }
+  return {"link":"~"+(t.link||""),"rodovias":t.rods||"","caminho principal":t.hab||"","distância":t.km?`${fmtNum(t.km)} km`:"","tempo":t.tempo||"","orientação":t.txt||"","situação na capa":t.sit?SC[t.sit]:"automática","situação no mapa oficial":g?SITG[g.sit]:"","boletim do mapa oficial":g&&g.bol?horaBol(g.bol):"","bloqueios":g?L(g.b):"","restrições":g?L(g.oc):"","aviso de veículos leves":m.leve||"","aviso de veículos pesados":m.pesado||"","letra do aviso de leves":m.leve?m.fl?fmtNum(m.fl):"automática":"","letra do aviso de pesados":m.pesado?m.fp?fmtNum(m.fp):"automática":"","cor do aviso de leves":m.leve?CORES[corDe(t,"leve")][0].toLowerCase():"","cor do aviso de pesados":m.pesado?CORES[corDe(t,"pesado")][0].toLowerCase():"","QR Code":t.rev?t.rev.st==="qr"?"liberado":"link indisponível":"a validar","segundo QR Code":o?"~"+[o.st,o.link,o.km,o.tempo,o.rods,JSON.stringify(o.gov||"")].join("|"):"~","desenho do mapa":"~"+JSON.stringify(t.mapa||"")}; }
 function difs(a,b){ const A=porChave(a||[]), B=porChave(b||[]), R=[];
   for(const [k,t] of B){ const x=A.get(k); if(!x){ R.push({k,c:"rota",de:"",para:"incluída"}); continue; } if(txTrj(x)===txTrj(t)) continue; const p=campos(x), q=campos(t); for(const c in q) if(p[c]!==q[c]) R.push({k,c,de:p[c][0]==="~"?"~":p[c],para:q[c][0]==="~"?"~":q[c]}); }
   for(const k of A.keys()) if(!B.has(k)) R.push({k,c:"rota",de:"",para:"removida"});
@@ -3118,7 +3177,19 @@ function linkDoDesenho(t){ const c=t.mapa.a, r=montaRota(t); let P=c.p; if(P.len
 function mexeu(todo){ const t=TRJ[PI]; saveTrj(); pintaPrev(todo); }
 /* texto em digitação: aparece na prévia daqui, fica copiado neste aparelho e só entra na lista (e vai para a equipe) ao sair do campo */
 let RASC=null; const RCAMPO={pvMsgL:(t,v)=>poeMsg(t,"leve",v),pvMsgP:(t,v)=>poeMsg(t,"pesado",v),pvTxt:(t,v)=>{ if(v.trim()) t.txt=v; else delete t.txt; }}, RNOME={pvMsgL:"aviso de veículos leves",pvMsgP:"aviso de veículos pesados",pvTxt:"orientação"};
-function poeMsg(t,v,x){ const m={...t.msg}; if(x.trim()) m[v]=x; else { delete m[v]; delete m[LETK[v]]; } if(Object.keys(m).length) t.msg=m; else delete t.msg; }
+/* copiar a cor e o tamanho da letra para outros avisos; o texto deles não muda */
+let CPV=""; function fechaCp(foco){ if(!CPV) return; const e=document.querySelector(`.avx[data-v=${CPV}]`), b=e.querySelector(".cp"); CPV=""; e.querySelector(".cpm").hidden=true; b.setAttribute("aria-expanded","false"); if(foco) b.focus(); }
+function abreCp(v,tecla){ if(CPV){ const x=CPV; fechaCp(); if(x===v) return; } confirmaRasc(); const t=TRJ[PI], m=limpaMsg(t.msg); if(!m||!m[v]) return; const e=document.querySelector(`.avx[data-v=${v}]`), c=corDe(t,v), f=m[LETK[v]]||0, o=v==="leve"?"pesado":"leve", nv=x=>x==="leve"?"leves":"pesados";
+  const todos=V=>TRJ.flatMap(x=>V.map(w=>[x,w])).filter(([x,w])=>temAv(x,w)&&!(x===t&&w===v)), O=[[`Veículos ${nv(o)} desta rota`,temAv(t,o)?[[t,o]]:[],1],[`Todos os avisos de ${nv(v)}`,todos([v])],["Todos os avisos do relatório",todos(["leve","pesado"])]], q=e.querySelector(".cpm");
+  q.innerHTML=`<p>Copiar <i style="background:${CORES[c][1]}"></i> <b>${CORES[c][0].toLowerCase()}</b> e <b>letra ${f?fmtNum(f.toFixed(1)):"automática"}</b> para:</p>${O.map(([n,L,s],i)=>`<button type="button" role="menuitem" data-i="${i}"${L.length?"":" disabled"}>${n}<em>${!L.length?s?"sem aviso":"nenhum outro":s?"":`mais ${L.length} aviso${L.length>1?"s":""}`}</em></button>`).join("")}<small>O texto dos avisos não muda. Dá para desfazer.</small>`;
+  q.querySelectorAll("button").forEach(b=>b.onclick=()=>{ const n=copiaEst(O[+b.dataset.i][1],c,f); fechaCp(true); if(!n) toast("Esses avisos já estão com este estilo.",4000); });
+  CPV=v; q.hidden=false; e.querySelector(".cp").setAttribute("aria-expanded","true"); q.scrollIntoView({block:"nearest"}); if(tecla){ const b=q.querySelector("button:not([disabled])"); if(b) b.focus(); } }
+function poeEst(t,v,c,f){ const m=limpaMsg(t.msg); if(!m||!m[v]) return; if(c&&c!=="laranja") m[CORK[v]]=c; else delete m[CORK[v]]; if(f) m[LETK[v]]=f; else delete m[LETK[v]]; t.msg=m; }
+function copiaEst(L,c,f){ const A=[]; for(const [t,v] of L){ const m=limpaMsg(t.msg), a=[corDe(t,v),m[LETK[v]]||0]; if(a[0]===c&&a[1]===f) continue; A.push([chaveDe(t),v,...a]); poeEst(t,v,c,f); } if(!A.length) return 0; mexeu();
+  comDesfazer(`Estilo copiado para ${A.length} aviso${A.length>1?"s":""}.`,()=>{ const P=porChave(TRJ); for(const [k,v,a,b] of A){ const t=P.get(k); if(t&&temAv(t,v)&&corDe(t,v)===c&&((limpaMsg(t.msg)||{})[LETK[v]]||0)===f) poeEst(t,v,a,b); } saveTrj(); if($("prev").style.display==="block") pintaPrev(); }); return A.length; }
+/* estilo escolhido com o campo ainda vazio: vale quando o texto chegar e é esquecido ao sair do campo sem escrever */
+let PEND=null; const pendDe=(t,v)=>PEND&&t&&PEND.k===chaveDe(t)&&PEND.v===v?PEND:null, temAv=(t,v)=>!!msgDe(t,v), corUI=(t,v)=>temAv(t,v)?corDe(t,v):(pendDe(t,v)||{}).c||"laranja", letUI=(t,v,um)=>temAv(t,v)?letDe(t,v,um):(pendDe(t,v)||{}).f||letAuto("",um), poePend=(t,v,o)=>{ PEND={...(pendDe(t,v)||{k:chaveDe(t),v}),...o}; };
+function poeMsg(t,v,x){ const m={...t.msg}; if(x.trim()){ const p=!m[v]&&pendDe(t,v); if(p&&p.f) m[LETK[v]]=p.f; if(p&&p.c&&p.c!=="laranja") m[CORK[v]]=p.c; m[v]=x; } else { delete m[v]; delete m[LETK[v]]; delete m[CORK[v]]; } if(Object.keys(m).length) t.msg=m; else delete t.msg; }
 function guardaRasc(){ try{ RASC?localStorage.setItem("ra_rasc",JSON.stringify(RASC)):localStorage.removeItem("ra_rasc"); }catch(e){} }
 function confirmaRasc(){ const x=RASC; if(!x) return; RASC=null; guardaRasc(); const t=porChave(TRJ).get(x.k); if(!t) return; const a=JSON.stringify([t.msg,t.txt]); RCAMPO[x.id](t,x.v.trim()); if(JSON.stringify([t.msg,t.txt])!==a) saveTrj(); if($("prev").style.display==="block") pintaPrev(); }
 function recuperaRasc(){ let x=null; try{ x=JSON.parse(localStorage.getItem("ra_rasc")||"null"); }catch(e){} const t=TRJ[PI]; if(RASC||!x||!RCAMPO[x.id]||typeof x.v!=="string"||!t||x.k!==chaveDe(t)) return;
@@ -3155,7 +3226,8 @@ function pintaPrev0(todo){
   for(const [id,v] of [["pvMsgL","leve"],["pvMsgP","pesado"]]){ const x=t.msg&&t.msg[v]||""; if(todo) $(id).value=x; $(id+"n").textContent=x?`${semNeg(x).length} de ${MSGMAX}`:""; }
   $("pvMsgAv").textContent=t.msg&&g&&caixasQr({...F,dec:decMain(F,false).k}).um?"Esta página sai com uma caixa só: os avisos ficam abaixo dela, com o tipo de veículo indicado.":t.msg?"Fica salvo até você apagar. Confira a cada atualização. O trecho entre ** sai em negrito.":"";
   { const P=g&&!r.erro?medePag({...F,dec:decMain(F,false).k}):null, um=P?P.um:true, M=limpaMsg(t.msg)||{};
-    document.querySelectorAll(".let").forEach(e=>{ const v=e.dataset.v, tem=!!M[v], f=letDe(t,v,um), fixo=!!M[LETK[v]]; e.hidden=!tem; e.querySelector("output").textContent=fmtNum(f.toFixed(1)); const B=e.querySelectorAll("button[data-d]"); B[0].disabled=f<=LETMIN; B[1].disabled=f>=LETMAX; B[2].setAttribute("aria-pressed",!fixo); });
+    document.querySelectorAll(".avx").forEach(e=>{ const v=e.dataset.v, tem=!!M[v], f=letUI(t,v,um), fixo=!!(tem?M[LETK[v]]:(pendDe(t,v)||{}).f); e.classList.toggle("tem",tem); e.style.setProperty("--c",CORES[corUI(t,v)][1]); for(const [q,x] of [[".ng","Selecione um trecho e clique (Ctrl+B)"],[".cp","Copiar estilo"]]){ const b=e.querySelector(q); b.setAttribute("aria-disabled",!tem); b.dataset.tip=tem?x:"Escreva o aviso primeiro"; } if(!tem) fechaCp(); e.querySelector("output").textContent=fmtNum(f.toFixed(1)); const B=e.querySelectorAll("button[data-d]"); B[0].disabled=f<=LETMIN; B[1].disabled=f>=LETMAX; B[2].setAttribute("aria-pressed",!fixo); });
+    document.querySelectorAll(".cor").forEach(e=>{ const v=e.dataset.v, c=corUI(t,v); e.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===c)); });
     const e=$("pvMapaH"), tem=!!(M.leve||M.pesado); e.hidden=!P||!tem; if(!e.hidden){ const sem=medePag({...F,t:{...t,msg:undefined},dec:decMain(F,false).k}).hm, p=Math.round(P.hm/sem*100); e.className=p<70?"pq":""; e.querySelector("span").textContent=p>=100?"Mapa no PDF: tamanho cheio.":`Mapa no PDF: ${p}% da altura que teria sem avisos.${p<70?" Diminua a letra ou o texto.":""}`; e.querySelector("i").style.width=p+"%"; } }
   // 3. traçado
   $("pvRods").placeholder="Ex.: MS-156, BR-376, MS-145";
@@ -3173,7 +3245,7 @@ function pintaPrev0(todo){
     $("pvAtuT").innerHTML=d?`<b>${dp?"Esta rota":"A rota do segundo QR Code"} está com os dados do boletim de ${horaBol((dp?t.gov:t.ov.gov).bol)}.</b> Se nada mudou no site, confirme abaixo. Se algo mudou, copie a página e cole ${dp?"no item 1":"no quadro do segundo QR Code"}.${base.ok?"":` Falta também: ${DEC[base.k][1].toLowerCase()}.`}`:a?`<b>Falta atualizar esta rota.</b> ${x}. Se nada mudou no site, confirme abaixo. Se algo mudou, copie a página e cole no item 1.${base.ok?"":` Também falta: ${DEC[base.k][1].toLowerCase()}.`}`:`<b>${x}.</b>${t.gov&&t.gov.bol?` Mapa oficial: boletim de ${horaBol(t.gov.bol)}.`:""}`; $("pvAtu").querySelector("br").style.display=$("pvAtuOk").hidden?"none":""; if(todo&&!DF&&pr&&GOV_FORM&&!$("pvAtuOk").hidden) abreGov(true); else if(!$("pvGov").hidden) $("pvAtuOk").hidden=true; }
   $("pvProx").className=D.ok?"gold":"sec"; const p=pendentes(); $("pvR").textContent=`${TRJ.length-p.length} de ${TRJ.length} conferidas`; $("pvProx").style.display=p.some(x=>x.i!==PI)?"":"none"; $("pvPdf").disabled=!!p.length&&exige();
 }
-const seloPv=(v,x,pre,t)=>x?`<div class="selo${temNeg(x)?" mx":""}" style="font-size:${(letDe(t,v,pre)*.8).toFixed(1)}px">${ico("alert",Math.round(letIco(letDe(t,v,pre))*.8),DK.tx,2.4)}<span>${pre?VT[v]+": ":""}${negHtml(x)}</span></div>`:"";
+const seloPv=(v,x,pre,t)=>x?`<div data-sv="${v}" class="selo${temNeg(x)?" mx":""}" style="background:${corHex(t,v)};font-size:${(letDe(t,v,pre)*.8).toFixed(1)}px">${ico("alert",Math.round(letIco(letDe(t,v,pre))*.8),DK.tx,2.4)}<span>${pre?VT[v]+": ":""}${negHtml(x)}</span></div>`:"";
 function caixaPv(r){ const FR=`<p class="frq">${ico("alert",20,"currentColor",2.2)}<span>${FRASE_H()}</span></p>`, Q=caixasQr({...r,dec:decMain(r,false).k}); return Q.um?`<div class="pc1${Q.um.k==="ind"?" ind":""}">${Q.um.qr?`<img src="${Q.um.qr}" alt="QR Code do link">`:Q.um.k==="qr"?'<span class="noq">QR Code indisponível sem internet</span>':TRI(54)}<div><b>${Q.um.t}</b><span>${Q.um.h}</span></div></div>${Q.um.k==="qr"?FR:""}${["leve","pesado"].map(v=>seloPv(v,msgDe(r.t,v),true,r.t)).join("")}`:`<div class="dq">${Q.map(c=>`<div><b>${VT[c.v]}</b>${c.qr?`<img src="${c.qr}" alt="QR Code para ${VN[c.v]}">${c.m||""}`:c.k==="qr"?"QR Code indisponível sem internet":`${TRI(40)}<br><strong>${c.t}</strong><br>${c.h}`}</div>`).join("")}</div>${Q.some(c=>c.k==="qr")?FR:""}${Q.some(c=>msgDe(r.t,c.v))?`<div class="sl2">${Q.map(c=>`<div>${seloPv(c.v,msgDe(r.t,c.v),false,r.t)}</div>`).join("")}</div>`:""}`; }
 /* rota do outro tipo de veículo: o segundo QR Code */
 function pintaOv(t,r,todo){
@@ -3249,9 +3321,17 @@ function ligaPrev(){
     if(a>=z){ toast("Selecione antes o trecho do aviso que vai ficar em negrito.",4000); c.focus(); return; } const tudo=L.slice(a,z).every(q=>q[1]||q[0]===" "); for(let i=a;i<z;i++) L[i][1]=!tudo; const y=negEsc(L), pos=n=>{ let k=0,m=0; while(k<y.length&&(m<n||y.startsWith("**",k))){ if(y.startsWith("**",k)){ if(m>=n&&n===z) break; k+=2; } else { k++; m++; } } return k; };
     c.focus(); c.value=y; c.setSelectionRange(pos(a),pos(z)); c.dispatchEvent(new Event("input",{bubbles:true})); };
   for(const [id,v] of [["pvMsgL","leve"],["pvMsgP","pesado"]]) $(id).addEventListener("keydown",e=>{ if((e.ctrlKey||e.metaKey)&&!e.altKey&&e.key.toLowerCase()==="b"){ e.preventDefault(); negrita(v); } });
-  document.querySelectorAll(".let .ng").forEach(b=>{ b.addEventListener("pointerdown",e=>e.preventDefault()); b.addEventListener("mousedown",e=>e.preventDefault()); });
-  document.querySelectorAll(".let").forEach(e=>e.addEventListener("click",ev=>{ const b=ev.target.closest("button"), t=TRJ[PI]; if(!b||!t) return; if(b.dataset.b){ negrita(e.dataset.v); return; } confirmaRasc(); const v=e.dataset.v, m=limpaMsg(t.msg); if(!m||!m[v]) return; const d=+b.dataset.d, F=oficial(montaRota(t)), um=t.gov?!!caixasQr({...F,dec:decMain(F,false).k}).um:true;
-    if(d) m[LETK[v]]=Math.min(LETMAX,Math.max(LETMIN,letDe(t,v,um)+d)); else delete m[LETK[v]]; t.msg=m; mexeu(); }));
+  /* a barra não tira o foco do campo: a seleção do texto e o teclado do celular continuam */
+  document.querySelectorAll(".let").forEach(e=>e.addEventListener("mousedown",ev=>ev.preventDefault()));
+  document.querySelectorAll(".avx").forEach(e=>e.addEventListener("focusout",()=>setTimeout(()=>{ if(e.contains(document.activeElement)||!PEND||PEND.v!==e.dataset.v) return; PEND=null; if($("prev").style.display==="block") pintaPrev(); },0)));
+  /* prova a cor enquanto o mouse está sobre ela; só o clique grava */
+  const prova=(v,c)=>{ const t=TRJ[PI]; if(!t) return; const a=corUI(t,v), h=CORES[c||a][1], q=$("pvCard").querySelector(`[data-sv=${v}]`); document.querySelector(`.avx[data-v=${v}]`).style.setProperty("--c",h); if(q){ q.style.background=h; q.classList.toggle("prova",!!c&&c!==a); } };
+  document.querySelectorAll(".cor").forEach(e=>{ e.addEventListener("pointerover",ev=>{ const b=ev.target.closest("button"); if(ev.pointerType==="mouse") prova(e.dataset.v,b&&b.dataset.c); }); e.addEventListener("pointerleave",()=>prova(e.dataset.v,null)); });
+  document.querySelectorAll(".cor").forEach(e=>e.addEventListener("click",ev=>{ ev.stopPropagation(); const b=ev.target.closest("button"), t=TRJ[PI]; if(!b||!t) return; confirmaRasc(); const v=e.dataset.v, m=limpaMsg(t.msg); if(!m||!m[v]){ poePend(t,v,{c:b.dataset.c}); pintaPrev(); return; } if(corDe(t,v)===b.dataset.c) return; if(b.dataset.c==="laranja") delete m[CORK[v]]; else m[CORK[v]]=b.dataset.c; t.msg=m; mexeu(); }));
+  document.querySelectorAll(".let").forEach(e=>e.addEventListener("click",ev=>{ const b=ev.target.closest("button"), t=TRJ[PI]; if(!b||!t) return; if(b.getAttribute("aria-disabled")==="true"){ toast("Escreva o aviso primeiro.",3000); return; } if(b.dataset.b){ negrita(e.dataset.v); return; } if(b.dataset.k){ abreCp(e.dataset.v,ev.detail===0); return; } confirmaRasc(); const v=e.dataset.v, m=limpaMsg(t.msg)||{}, vz=!m[v]; const d=+b.dataset.d, F=oficial(montaRota(t)), um=t.gov?!!caixasQr({...F,dec:decMain(F,false).k}).um:true;
+    const nf=d?Math.min(LETMAX,Math.max(LETMIN,letUI(t,v,um)+d)):0; if(vz){ poePend(t,v,{f:nf}); pintaPrev(); return; } if(nf) m[LETK[v]]=nf; else delete m[LETK[v]]; t.msg=m; mexeu(); }));
+  document.addEventListener("pointerdown",e=>{ if(CPV&&!e.target.closest(".cpm,.cp")) fechaCp(); });
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&CPV){ e.preventDefault(); e.stopPropagation(); fechaCp(true); } },true);
   for(const id of ["pvMsgL","pvMsgP"]) $(id).addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); $(id).blur(); } }); // aviso é uma frase só: Enter conclui
   for(const id in RCAMPO){ $(id).addEventListener("input",()=>{ const t=TRJ[PI]; if(!t) return; if(id!=="pvTxt"&&/[\r\n]/.test($(id).value)) $(id).value=$(id).value.replace(/\s*[\r\n]+\s*/g," "); if(id!=="pvTxt"&&semNeg($(id).value).length>MSGMAX){ const p=$(id).selectionStart; $(id).value=negEsc(negLe($(id).value).slice(0,MSGMAX)); $(id).setSelectionRange(p,p); } RASC={k:chaveDe(t),id,v:$(id).value}; guardaRasc(); pintaPrev(); });
     $(id).addEventListener("blur",()=>{ if(document.activeElement!==$(id)) confirmaRasc(); }); } // trocar de janela não conta como sair do campo
@@ -3273,7 +3353,7 @@ function ligaPrev(){
 }
 
 /* ---- geração do PDF (layout institucional BPMRv) ---- */
-const APP_VER="v9.8 · 27/12/2026";
+const APP_VER="v9.11 · 27/12/2026";
 async function gerarPdfTrajetos(){
   if(!BOL){ const m='Carregue o boletim antes de gerar o PDF.'; pdfMsg(`<div class="err">${m}</div>`); toast(m,5000); return; }
   if(!TRJ.length) return; const p=pendentes(); if(p.length&&exige()){ abrePrev(p[0].i); return; }
@@ -3384,7 +3464,7 @@ const letDe=(t,v,um)=>(limpaMsg(t.msg)||{})[LETK[v]]||letAuto(semNeg(msgDe(t,v))
 const letLh=f=>Math.round(f*1.24), letIco=f=>Math.round(f*1.1);
 function linhasDe(x,f,larg){ const L=larg/f*.985, sp=.278; let n=1, w=letIco(f)/f+6/f; for(const p of x.split(" ")){ let k=largura(p); if(w+k>L&&w>0){ n++; w=0; } while(k>L){ n++; k-=L; } w+=k+sp; } return n; }
 const avisoTx=(t,v,um)=>(um?VT[v]+": ":"")+semNeg(msgDe(t,v)), avisoHt=(t,v,um)=>(um?VT[v]+": ":"")+negHtml(msgDe(t,v)), avisoH=(t,v,um)=>{ if(!msgDe(t,v)) return 0; const f=letDe(t,v,um); return linhasDe(avisoTx(t,v,um),f,um?584:273)*letLh(f)+12; };
-const avisoP=(t,v,um)=>{ if(!msgDe(t,v)) return ""; const f=letDe(t,v,um); return `<p class="selo${temNeg(msgDe(t,v))?" mx":""}" style="font-size:${f}px;line-height:${letLh(f)}px"><span>${ico("alert",letIco(f),DK.tx,2.6)}${avisoHt(t,v,um)}</span></p>`; };
+const avisoP=(t,v,um)=>{ if(!msgDe(t,v)) return ""; const f=letDe(t,v,um); return `<p class="selo${temNeg(msgDe(t,v))?" mx":""}" style="background:${corHex(t,v)};font-size:${f}px;line-height:${letLh(f)}px"><span>${ico("alert",letIco(f),DK.tx,2.6)}${avisoHt(t,v,um)}</span></p>`; };
 const MAPAMAX=430;
 function medePag(r){ // r: página pelo mapa oficial, com dec
   const Q=caixasQr(r), um=!!Q.um, V=um?["leve","pesado"].filter(v=>msgDe(r.t,v)):Q.map(c=>c.v), H=V.map(v=>avisoH(r.t,v,um)), hx=!H.some(Boolean)?0:um?H.reduce((a,b)=>a+b,0)+(H.length-1)*7:Math.max(...H);
@@ -3689,7 +3769,7 @@ section{background:#E6F8FE}
 .rt{font-size:35px;letter-spacing:-.4px}.chip{border-radius:8px;font-size:22px;padding:4px 14px 3px}.pill{font-size:24px;letter-spacing:.8px;padding:7px 18px 6px}.pill small{font-family:HN,Arial,sans-serif;letter-spacing:0;opacity:1}
 .f1 .rt{font-size:31px}.f1 .pill small{font-size:20px}.it p{color:#3C4A5E}.more{color:#1E6FB5}
 .mapbox,.gm,.gv{border-radius:14px}.gm,.gv{border-color:#3DB3DB}.gvh{font-family:HNCn,Arial,sans-serif;font-weight:900;font-size:25px;letter-spacing:.8px}.gmt b{font-size:31px;letter-spacing:-.3px}.gvi b{font-size:25px}
-section p.selo{background:#EF8A1F;color:#08223F}section p.selo svg{vertical-align:-.17em}section p.selo.mx{font-weight:500}section p.selo b{font-weight:800}section .frq{background:#D7261E}
+section p.selo{background:#FFAF00;color:#08223F}section p.selo svg{vertical-align:-.17em}section p.selo.mx{font-weight:500}section p.selo b{font-weight:800}section .frq{background:#D7261E}
 .pgrid{left:60px;top:276px;width:1800px}.pn{font-size:33px;letter-spacing:-.4px;text-overflow:clip;line-height:1.15}.cp .pn{font-size:30px}.ps{font-size:22px;color:#0E3B6E;letter-spacing:1.6px}.psub{font-weight:500;text-overflow:clip}.ppg b,.cp .ppg b{font-size:36px}
 .legend{left:60px;bottom:106px}.hv{font-family:HN,Arial;background:#fff}
 .nota{left:60px;top:276px;width:1800px}.ncards{left:60px;top:704px;width:1800px}.nc h3{font-family:HNBlk,Arial,sans-serif;font-weight:900;font-size:31px;padding-right:60px;letter-spacing:-.3px}
